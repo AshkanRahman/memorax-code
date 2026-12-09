@@ -440,3 +440,10 @@ memory, or local trace artifacts in a public report.
 ## License
 
 MemoraX Code is available under the [MIT License](LICENSE).
+
+
+## 🎨 Style Note
+Theme customization is supported.
+PR for UI improvement is highly welcome.
+## 📄 License
+MIT
